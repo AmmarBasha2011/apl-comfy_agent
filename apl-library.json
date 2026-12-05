@@ -1,0 +1,20 @@
+{
+  "name": "comfy_agent",
+  "package": "comfy-agent",
+  "version": "1.0.0",
+  "title": "مكتبة comfy_agent — مكتبة comfy_agent للغة APL للغة APL",
+  "description": "مكتبة comfy_agent للغة APL. كلمات عربية للغة APL تلف حزمة comfy_agent.",
+  "entry": "comfy_agent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "comfy-agent"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "comfy_agent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-comfy_agent"
+}
